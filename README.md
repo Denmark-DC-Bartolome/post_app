@@ -2,13 +2,20 @@
 
 # Laravel Library System
 
-### Overview
+## Overview
 
 The system demonstrates the implementation of three core database relationships:
 
 - one-to-one
 - One-to-Many
 - Many-to-Many (using a Pivot Table)
+
+## Database Structure
+
+### Tables and Fields
+
+#### Books
+
 
 
 
