@@ -11,10 +11,12 @@
     - [Authors](#authors)
     - [Categories](#categories)
     - [Book Category (Pivot Table)](#book-category-pivot-table)
+      
 - [Relationships Implemented](#relationships-implemented)
   - [One-to-One Relationship](#one-to-one-relationship)
   - [One-to-Many Relationship](#one-to-many-relationship)
   - [Many-to-Many Relationship](#many-to-many-relationship)
+ 
 - [ERD (Entity Relationship Diagram)](#erd-entity-relationship-diagram)
 
 ## Overview
