@@ -34,7 +34,7 @@ The system demonstrates the implementation of three core database relationships:
 - name
 - timestamps
 ### Book_Category(Pivot Table)
--id(PK)
+- id(PK)
 - book_id(FK)
 - category_id(FK)
 
