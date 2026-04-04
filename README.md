@@ -2,6 +2,11 @@
 
 # Laravel Library System
 
+## Table of Contents
+- [Overview](##Overview)
+- [Installation](#installation)
+- [ERD](##ERD)
+
 ## Overview
 
 The system demonstrates the implementation of three core database relationships:
