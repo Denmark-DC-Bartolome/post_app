@@ -59,7 +59,12 @@ Book ↔ Category
 
 ## ERD (Entity Relationship Diagram)
 
-<img width="600" height="514" alt="Screenshot 2026-04-04 111200" src="https://github.com/user-attachments/assets/101ae5e3-906b-4854-b6c3-a6b519f8ee19" />
+<img width="778" height="384" alt="Screenshot 2026-04-04 114106" src="https://github.com/user-attachments/assets/88ca1e7b-8565-4c96-a399-506fb7e2d898" />
+
+
+
+
+
 
 
 
