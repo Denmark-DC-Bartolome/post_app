@@ -19,7 +19,7 @@ The system demonstrates the implementation of three core database relationships:
 - author_id (FK)
 - title
 
-### ISBNs
+#### ISBNs
 - id(PK)
 - book_id(PK,Unique)
 - isbn_number(unique)
@@ -40,18 +40,18 @@ The system demonstrates the implementation of three core database relationships:
 
 ## Relationships Implemented
 
-### One-to-One Relationship
+#### One-to-One Relationship
 Book ↔ ISBN
 - Each book has one ISBN
 - Each ISBN belongs to one book
 - Enforced using a unique foreign key (book_id) in the ISBN table
 
-### One-to-Many Relationship
+#### One-to-Many Relationship
 Author → Books
 - Author → Books
 - Each book belongs to one author
 
-### Many-to-Many Relationship
+#### Many-to-Many Relationship
 Book ↔ Category
 - A book can belong to multiple categories
 - A category can contain multiple books
