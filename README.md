@@ -15,8 +15,33 @@ The system demonstrates the implementation of three core database relationships:
 ### Tables and Fields
 
 #### Books
+- id(PK
+- author_id (FK)
+- title
 
+### ISBNs
+- id(PK)
+- book_id(PK,Unique)
+- isbn_number(unique)
 
+### Authors
+- id(PK)
+- first_name
+- last_name
+
+### Categories
+- id (PK)
+- name
+- timestamps
+### Book_Category(Pivot Table)
+-id(PK)
+- book_id(FK)
+- category_id(FK)
+
+## Relationships Implemented
+
+### One-to-One Relationship
+Book ↔ ISBN
 
 
 
