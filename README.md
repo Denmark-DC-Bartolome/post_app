@@ -24,16 +24,16 @@ The system demonstrates the implementation of three core database relationships:
 - book_id(PK,Unique)
 - isbn_number(unique)
 
-### Authors
+#### Authors
 - id(PK)
 - first_name
 - last_name
 
-### Categories
+#### Categories
 - id (PK)
 - name
 - timestamps
-### Book_Category(Pivot Table)
+#### Book_Category(Pivot Table)
 - id(PK)
 - book_id(FK)
 - category_id(FK)
