@@ -3,9 +3,19 @@
 # Laravel Library System
 
 ## Table of Contents
-- [Overview](##Overview)
-- [Installation](#installation)
-- [ERD](##ERD)
+- [Overview](#overview)
+- [Database Structure](#database-structure)
+  - [Tables and Fields](#tables-and-fields)
+    - [Books](#books)
+    - [ISBNs](#isbns)
+    - [Authors](#authors)
+    - [Categories](#categories)
+    - [Book Category (Pivot Table)](#book-category-pivot-table)
+- [Relationships Implemented](#relationships-implemented)
+  - [One-to-One Relationship](#one-to-one-relationship)
+  - [One-to-Many Relationship](#one-to-many-relationship)
+  - [Many-to-Many Relationship](#many-to-many-relationship)
+- [ERD (Entity Relationship Diagram)](#erd-entity-relationship-diagram)
 
 ## Overview
 
