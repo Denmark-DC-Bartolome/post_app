@@ -42,8 +42,24 @@ The system demonstrates the implementation of three core database relationships:
 
 ### One-to-One Relationship
 Book ↔ ISBN
+- Each book has one ISBN
+- Each ISBN belongs to one book
+- Enforced using a unique foreign key (book_id) in the ISBN table
 
+### One-to-Many Relationship
+Author → Books
+- Author → Books
+- Each book belongs to one author
 
+### Many-to-Many Relationship
+Book ↔ Category
+- A book can belong to multiple categories
+- A category can contain multiple books
+- Implemented using a pivot table (book_category)
+
+## ERD (Entity Relationship Diagram)
+
+<img width="600" height="514" alt="Screenshot 2026-04-04 111200" src="https://github.com/user-attachments/assets/101ae5e3-906b-4854-b6c3-a6b519f8ee19" />
 
 
 
