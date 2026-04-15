@@ -2,16 +2,20 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
-use illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
-
-#[Fillable(['first_name', 'last_name'])]
 class Author extends Model
 {
-    // One-to-Many
-    public function books(): HasMany
+    protected $fillable = ['first_name', 'last_name', 'user_id'];
+
+    public function user() : BelongsTo
+    {
+        return $this->belongsTo(User::class);
+    }
+
+    public function books() : HasMany
     {
         return $this->hasMany(Book::class);
     }
